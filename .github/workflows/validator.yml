@@ -32,6 +32,6 @@ jobs:
           path: app/build/reports/tests/testReleaseUnitTest
       - name: Report
         if: ${{ always() }}
-        uses: FlickerSoul/android-test-report-actions@v1.3.1
+        uses: FlickerSoul/android-test-report-actions@v1.4.0
         with:
           working-directory: "./app/build/test-results/testReleaseUnitTest"
